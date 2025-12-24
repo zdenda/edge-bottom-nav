@@ -1,7 +1,6 @@
 package com.example.myapplication
 
 import android.os.Bundle
-import android.util.Log
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowCompat
@@ -44,18 +43,25 @@ class MainActivity : AppCompatActivity() {
 
         ViewCompat.setOnApplyWindowInsetsListener(binding.root) { _, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
+            val ime = insets.getInsets(WindowInsetsCompat.Type.ime())
 
             // Apply top inset to the app bar
             binding.appBar.updatePadding(top = systemBars.top)
 
-            // Apply bottom inset to the bottom navigation
-            binding.bottomNavigation.updatePadding(bottom = systemBars.bottom)
-
-            // Apply horizontal insets to the fragment container to avoid cutouts
-            binding.fl.updatePadding(
+            // Apply horizontal insets to the main container
+            binding.mainContainer.updatePadding(
                 left = systemBars.left,
                 right = systemBars.right
             )
+
+            // Calculate the height of the keyboard NOT overlapping the system bar
+            val keyboardHeightAboveNav = (ime.bottom - systemBars.bottom).coerceAtLeast(0)
+
+            // Pad the container by only the extra keyboard height
+            binding.mainContainer.updatePadding(bottom = keyboardHeightAboveNav)
+
+            // The BNV should always have padding for the system gesture bar
+            binding.bottomNavigation.updatePadding(bottom = systemBars.bottom)
 
             // Return the insets so that other views can also consume them
             insets
