@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">Edge Bottom Navigation App</string>
     <string name="action_settings">Settings</string>
     <!-- Strings used for fragments for navigation -->
     <string name="first_fragment_label">First Fragment</string>
@@ -41,6 +41,38 @@
         libero justo consectetur ipsum, in mollis nisl ex sed nisl. Donec maximus ullamcorper
         sodales. Praesent bibendum rhoncus tellus nec feugiat. In a ornare nulla. Donec rhoncus
         libero vel nunc consequat, quis tincidunt nisl eleifend. Cras bibendum enim a justo luctus
-        vestibulum. Fusce dictum libero quis erat maximus, vitae volutpat diam dignissim.
+        vestibulum. Fusce dictum libero quis erat maximus, vitae volutpat diam dignissim.\n\n
+        Duis id interdum ligula, vitae faucibus lacus. Proin vestibulum elementum lorem,
+        volutpat egestas eros vehicula a. Curabitur at tellus non neque rutrum malesuada.
+        Mauris elementum eleifend nisi id condimentum. Nullam nec arcu enim. Lorem ipsum dolor sit
+        amet, consectetur adipiscing elit. Phasellus et sapien sed urna pellentesque consectetur.
+        Donec quis turpis in sapien condimentum dignissim. Phasellus turpis erat, tristique sed
+        porta vitae, egestas eget velit. Fusce scelerisque blandit sollicitudin.
+        Nunc ullamcorper ligula metus, id tempor eros lobortis eu.\n\n
+        Quisque blandit risus eget molestie condimentum. Vivamus congue vulputate tincidunt.
+        Morbi molestie mi ac tortor tempus facilisis. Nullam at enim neque. Curabitur dignissim ut
+        metus eu elementum. Nunc pellentesque consectetur risus, non porttitor dolor semper id.
+        Fusce interdum ac eros non scelerisque. Cras varius porta placerat. Quisque bibendum ligula
+        ultricies euismod vestibulum. Donec in iaculis lectus. Praesent mauris dui, fermentum vel
+        aliquam sed, rhoncus sed ligula. Nunc eget luctus mi, id commodo sapien. Aenean pretium,
+        lacus a faucibus gravida, enim ex efficitur mi, ac ullamcorper mi ligula sit amet est.
+        Duis laoreet tristique metus, eu auctor metus. Morbi rhoncus lorem at est varius
+        malesuada.\n\n
+        Fusce sed mauris vitae turpis vehicula imperdiet. Pellentesque nec laoreet risus. Donec
+        aliquam ex efficitur, placerat dui in, tristique magna. Praesent neque nibh, dictum
+        tristique nisl in, dignissim interdum nulla. Sed maximus quam vel iaculis sagittis.
+        Proin a erat sagittis, ornare eros in, mollis augue. Suspendisse potenti. Pellentesque
+        habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Curabitur
+        efficitur, elit eget eleifend vestibulum, elit metus rutrum tellus, gravida luctus ante
+        nulla et est. Duis mollis mauris a libero luctus, eu congue urna posuere. Morbi a egestas
+        mauris, sagittis gravida tortor. Mauris fringilla interdum sem, in posuere urna feugiat
+        vitae. Interdum et malesuada fames ac ante ipsum primis in faucibus. Vivamus eget viverra
+        orci. Suspendisse porta vitae felis vel consectetur.\n\n
+        Nunc eget sapien eget erat eleifend placerat vel tristique neque. Vestibulum magna lorem,
+        posuere vulputate nibh quis, ultricies volutpat sem. Donec tempus sit amet odio ac aliquam.
+        Morbi scelerisque commodo est fermentum pretium. Ut consequat leo eget urna vehicula, a
+        egestas neque aliquet. Pellentesque mattis sapien ac nisi faucibus, ac tincidunt mauris
+        gravida. Maecenas semper diam id lobortis fringilla. In nibh tellus, vehicula non ex et,
+        tempus aliquam neque.\n\n
     </string>
 </resources>
