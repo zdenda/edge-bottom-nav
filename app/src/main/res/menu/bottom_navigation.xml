@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
-
     <item
-
-        android:icon="@android:drawable/ic_menu_more"
-        android:title="Test 1" />
-
+        android:id="@+id/firstFragment"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:title="@string/first_fragment_label" />
     <item
-
-        android:icon="@android:drawable/ic_dialog_alert"
-        android:title="Test 2" />
-
+        android:id="@+id/secondFragment"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="@string/second_fragment_label" />
 </menu>
