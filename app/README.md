@@ -28,3 +28,15 @@ bars are partially obscured by the system status and navigation bars.
 * **Keyboard & IME Handling (SDK 21+):** There is a known limitation where scrolling to the bottom
 of the layout is blocked when the software keyboard is open. This affects Lollipop and potentially
 * other versions.
+
+## 📚 Sources
+* https://developer.android.com/about/versions/15/behavior-changes-15#window-insets
+* https://developer.android.com/about/versions/16/behavior-changes-16
+* https://developer.android.com/develop/ui/views/layout/edge-to-edge
+* https://developer.android.com/design/ui/mobile/guides/layout-and-content/edge-to-edge
+* https://medium.com/androiddevelopers/insets-handling-tips-for-android-15s-edge-to-edge-enforcement-872774e8839b
+* https://m3.material.io/blog/migrating-material-3
+* https://m3.material.io/components/navigation-bar/overview
+* https://github.com/material-components/material-components-android/blob/master/docs/components/TopAppBar.md
+* https://github.com/material-components/material-components-android/blob/master/docs/components/BottomNavigation.md
+* https://github.com/material-components/material-components-android/blob/master/docs/getting-started.md
