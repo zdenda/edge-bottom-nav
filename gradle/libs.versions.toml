@@ -1,14 +1,21 @@
 [versions]
-agp = "9.0.1"
-kotlin = "2.2.21"
+agp = "9.2.1"
+#noinspection GradleDependency v1.13.0 needs minSdkVersion 19
 coreKtx = "1.12.0"
 junit = "4.13.2"
+#noinspection GradleDependency v1.2.0 needs minSdkVersion 19
 junitVersion = "1.1.5"
+#noinspection GradleDependency v3.6.0 needs minSdkVersion 19
 espressoCore = "3.5.1"
+#noinspection GradleDependency v1.7.0 needs minSdkVersion 21
 appcompat = "1.6.1"
+#noinspection GradleDependency v1.12.0 needs minSdkVersion 19
 material = "1.11.0"
+#noinspection GradleDependency v2.2.0 needs minSdkVersion 21
 constraintlayout = "2.1.4"
+#noinspection GradleDependency v2.8.0 needs minSdkVersion 21
 navigationFragmentKtx = "2.7.7"
+#noinspection GradleDependency v2.8.0 needs minSdkVersion 21
 navigationUiKtx = "2.7.7"
 
 [libraries]
@@ -24,4 +31,3 @@ androidx-navigation-ui-ktx = { group = "androidx.navigation", name = "navigation
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
-kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
