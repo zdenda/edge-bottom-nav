@@ -1,9 +1,9 @@
 package com.example.myapplication
 
 import android.os.Bundle
+import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
-import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.updatePadding
 import androidx.navigation.NavController
@@ -23,8 +23,12 @@ class MainActivity : AppCompatActivity() {
     private lateinit var navController: NavController
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        enableEdgeToEdge()
         super.onCreate(savedInstanceState)
-        WindowCompat.setDecorFitsSystemWindows(window, false)
+
+        if (android.os.Build.VERSION.SDK_INT >= 29) {
+            window.isNavigationBarContrastEnforced = false
+        }
 
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
@@ -45,8 +49,12 @@ class MainActivity : AppCompatActivity() {
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
             val ime = insets.getInsets(WindowInsetsCompat.Type.ime())
 
-            // Apply top inset to the app bar
-            binding.appBar.updatePadding(top = systemBars.top)
+            // Apply top and side insets to the app bar.
+            binding.appBar.updatePadding(
+                top = systemBars.top,
+                left = systemBars.left,
+                right = systemBars.right
+            )
 
             // Apply horizontal insets to the main container
             binding.mainContainer.updatePadding(
@@ -54,17 +62,17 @@ class MainActivity : AppCompatActivity() {
                 right = systemBars.right
             )
 
-            // Calculate the height of the keyboard NOT overlapping the system bar
-            val keyboardHeightAboveNav = (ime.bottom - systemBars.bottom).coerceAtLeast(0)
-
-            // Pad the container by only the extra keyboard height
-            binding.mainContainer.updatePadding(bottom = keyboardHeightAboveNav)
-
-            // The BNV should always have padding for the system gesture bar
+            // The BottomNavigationView should always have padding for the system navigation bar
+            // so its icons are not obscured by the gesture bar or buttons.
             binding.bottomNavigation.updatePadding(bottom = systemBars.bottom)
 
-            // Return the insets so that other views can also consume them
-            insets
+            // We pad the container by the EXTRA height the keyboard takes up beyond the system bars.
+            // This prevents "double padding" where the BNV is pushed up by both the keyboard AND the nav bar.
+            val extraKeyboardHeight = (ime.bottom - systemBars.bottom).coerceAtLeast(0)
+            binding.mainContainer.updatePadding(bottom = extraKeyboardHeight)
+
+            // Return CONSUMED to tell the system we've handled the insets manually.
+            WindowInsetsCompat.CONSUMED
         }
 
     }
