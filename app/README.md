@@ -22,6 +22,9 @@ The following items are identified as priorities for future development:
   * Click on the button **Go to 2nd Fragment** (we are redirected to the Second Fragment)
   * Click on the First Fragment in the Bottom Navigation (nothing happens!!!)
 
+### 2. Performance & UI
+* **App isn't responding (ANR)**: When scrolling in the `FirstFragment`'s list, the app may freeze or become unresponsive. This is due to the `RecyclerView` being placed inside a `NestedScrollView` with `wrap_content` height, which disables view recycling for large lists.
+
 ## 📚 Sources
 * https://developer.android.com/about/versions/15/behavior-changes-15#window-insets
 * https://developer.android.com/about/versions/16/behavior-changes-16

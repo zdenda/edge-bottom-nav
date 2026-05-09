@@ -17,6 +17,11 @@ android {
     }
 
     buildTypes {
+        debug {
+            // SDK 21 is required for native support of Multidex
+            // so this might break debug builds on older devices
+            //multiDexEnabled = true
+        }
         release {
             isMinifyEnabled = false
             proguardFiles(
@@ -42,6 +47,9 @@ dependencies {
     implementation(libs.androidx.constraintlayout)
     implementation(libs.androidx.navigation.fragment.ktx)
     implementation(libs.androidx.navigation.ui.ktx)
+    implementation(libs.androidx.paging.runtime)
+    implementation(libs.androidx.paging.common)
+    implementation(libs.androidx.recyclerview)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)

@@ -13,7 +13,21 @@
             android:id="@+id/firstFragment"
             android:name="com.example.myapplication.FirstFragment"
             android:label="@string/first_fragment_label"
-            tools:layout="@layout/fragment_first" />
+            tools:layout="@layout/fragment_first" >
+            <action
+                android:id="@+id/action_firstFragment_to_firstDetailFragment"
+                app:destination="@id/firstDetailFragment" />
+        </fragment>
+
+        <fragment
+            android:id="@+id/firstDetailFragment"
+            android:name="com.example.myapplication.FirstDetailFragment"
+            android:label="First Detail"
+            tools:layout="@layout/fragment_first_detail">
+            <argument
+                android:name="item_text"
+                app:argType="string" />
+        </fragment>
 
         <action
             android:id="@+id/action_from_first_to_second"
