@@ -17,10 +17,10 @@ challenges in the Android ecosystem.
 The following items are identified as priorities for future development:
 
 ### 1. Navigation & Logic
-* **Fragment Switching:** The `BottomNavigationView` is currently a visual placeholder and does not
-yet trigger fragment transactions.
-* **Home AppBar UI:** The Home fragment incorrectly displays a "Back" navigation icon in the
-`AppBar`. This needs to be updated to show the correct top-level menu or hidden entirely.
+* This navigation path doesn't work:
+  * Start app (we are on the First Fragment)
+  * Click on the button **Go to 2nd Fragment** (we are redirected to the Second Fragment)
+  * Click on the First Fragment in the Bottom Navigation (nothing happens!!!)
 
 ## 📚 Sources
 * https://developer.android.com/about/versions/15/behavior-changes-15#window-insets
