@@ -19,8 +19,8 @@ The following items are identified as priorities for future development:
 ### 1. Navigation & Logic
 * This navigation path doesn't work:
   * Start app (we are on the First Fragment)
-  * Click on the button **Go to 2nd Fragment** (we are redirected to the Second Fragment)
-  * Click on the First Fragment in the Bottom Navigation (nothing happens!!!)
+  * Click on the button **Go to 2nd Fragment** (@+id/button_first) (we are redirected to the Second Fragment)
+  * Click on the First Fragment in the Bottom Navigation (@id/navFirst) (nothing happens!!!)
 
 ### 2. Performance & UI
 * **App isn't responding (ANR)**: When scrolling in the `FirstFragment`'s list, the app may freeze or become unresponsive. This is due to the `RecyclerView` being placed inside a `NestedScrollView` with `wrap_content` height, which disables view recycling for large lists.

@@ -29,10 +29,6 @@
                 app:argType="string" />
         </fragment>
 
-        <action
-            android:id="@+id/action_from_first_to_second"
-            app:destination="@id/navSecond" />
-
     </navigation>
 
     <navigation
@@ -45,10 +41,18 @@
             android:label="@string/second_fragment_label"
             tools:layout="@layout/fragment_second" />
 
-        <action
-            android:id="@+id/action_from_second_to_first"
-            app:destination="@id/navFirst" />
-
     </navigation>
+
+    <action
+        android:id="@+id/action_from_first_to_second"
+        app:destination="@id/navSecond"
+        app:popUpTo="@id/navFirst"
+        app:popUpToInclusive="true" />
+
+    <action
+        android:id="@+id/action_from_second_to_first"
+        app:destination="@id/navFirst"
+        app:popUpTo="@id/navFirst"
+        app:popUpToInclusive="true" />
 
 </navigation>
