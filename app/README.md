@@ -16,14 +16,10 @@ challenges in the Android ecosystem.
 
 The following items are identified as priorities for future development:
 
-### 1. Navigation & Logic
-* This navigation path doesn't work:
-  * Start app (we are on the First Fragment)
-  * Click on the button **Go to 2nd Fragment** (@+id/button_first) (we are redirected to the Second Fragment)
-  * Click on the First Fragment in the Bottom Navigation (@id/navFirst) (nothing happens!!!)
-
-### 2. Performance & UI
+### 1. Performance & UI
 * **App isn't responding (ANR)**: When scrolling in the `FirstFragment`'s list, the app may freeze or become unresponsive. This is due to the `RecyclerView` being placed inside a `NestedScrollView` with `wrap_content` height, which disables view recycling for large lists.
+* **Missing Scroll Effects**: There is no animation or visual effect (like overscroll) when reaching the top or bottom of the list.
+* **Grey Status Bar on SDK 21**: The status bar appears grey instead of transparent on Android 5.0 (API 21), which breaks the edge-to-edge experience on older devices.
 
 ## 📚 Sources
 * https://developer.android.com/about/versions/15/behavior-changes-15#window-insets
